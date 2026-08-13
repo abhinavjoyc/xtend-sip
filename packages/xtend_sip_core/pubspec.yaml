@@ -1,0 +1,14 @@
+name: xtend_sip_core
+description: >-
+  Pure-Dart SIP/VoIP core: SIP signalling, SDP, RTP, RTCP, G.711 codec and
+  transports, implemented from scratch with no external SIP/RTP dependency.
+  No Flutter dependency.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
