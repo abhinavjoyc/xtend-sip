@@ -2,7 +2,7 @@
 .dart_tool/
 
 # Library packages don't commit the dependency lockfile
-pubspec.lock/
+pubspec.lock
 
 # OS/editor
 .DS_Store
